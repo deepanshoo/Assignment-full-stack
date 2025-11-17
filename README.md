@@ -114,3 +114,11 @@ npm test
 - Single file upload only
 - No image optimization 
 
+## Snapshot of frontend 
+
+<img width="1919" height="928" alt="image" src="https://github.com/user-attachments/assets/1a543271-ec25-4e63-85f1-906d9c0651ab" />
+
+## Snapshot of backend testing
+
+<img width="945" height="395" alt="image" src="https://github.com/user-attachments/assets/65dd86fd-ea9c-484a-89b7-cdc39a9d5733" />
+
